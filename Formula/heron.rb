@@ -1,8 +1,8 @@
 class Heron < Formula
   desc "Sync your apps and their settings across Macs"
   homepage "https://github.com/themarinafoundry/heron"
-  url "https://github.com/themarinafoundry/heron/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "31848e2656b0e3c2180cb0453f814136d3e4dbc4b701041d48ad6eef20aba95c"
+  url "https://github.com/themarinafoundry/heron/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "432b745a6046f60394baec2d74c23196ab8be1e64e6397f498db5d937d8b08b3"
   license "MIT"
   head "https://github.com/themarinafoundry/heron.git", branch: "main"
 
